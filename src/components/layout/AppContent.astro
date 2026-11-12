@@ -1,0 +1,47 @@
+---
+import Folder from "../ui/Folder/Folder.astro";
+import FolderContent from "../ui/Folder/FolderContent.astro";
+import FolderHeader from "../ui/Folder/FolderHeader.astro";
+---
+
+<main>
+   <svg xmlns="http://www.w3.org/2000/svg"
+     style="position: absolute; width: 0; height: 0;"
+     aria-hidden="true">
+    <defs>
+      <clipPath id="clipPath-tab" clipPathUnits="objectBoundingBox">
+        <path d="
+          M 0.0788027 0.275999
+          C 0.0907673 0.166963 0.142420 0 0.193229 0
+          H 0.695905
+          C 0.731347 0 0.765055 0.053757 0.782871 0.147378
+          L 0.877551 0.506631
+          L 1 1
+          H 0
+          L 0.0788027 0.275999
+          Z
+        " />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <Folder>
+    <FolderHeader slot="header" />
+    <FolderContent slot="content">
+      hello world
+    </FolderContent>
+  </Folder>
+</main>
+
+<style>
+  main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    .folder {
+      max-width: 60rem;
+    }
+  }
+</style>

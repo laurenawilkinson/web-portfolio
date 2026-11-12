@@ -1,9 +1,26 @@
 ---
+import AppContent from "../components/layout/AppContent.astro";
 import AppHead from "../components/layout/AppHead.astro";
 ---
 <html>
   <AppHead />
   <body>
-    <h1>Hello, World!</h1>
+    <AppContent />
   </body>
 </html>
+
+<style>
+  :global(button),
+  :global(input),
+  :global(textarea),
+  :global(select) {
+    font-family: inherit;
+  }
+  
+  body {
+    padding-inline: 1rem;
+    margin: 0;
+    font-family: var(--font-inconsolata);
+  }
+
+</style>

@@ -1,0 +1,18 @@
+<div class="folder">
+  <slot name="header" />
+  <slot name="content" />
+</div>
+
+<style>
+  .folder {
+    --folder-background-h: 290;
+    --folder-background-s: 7%;
+    --folder-background-l: 17%;
+    --folder-background: hsl(var(--folder-background-h), var(--folder-background-s), var(--folder-background-l));
+    --folder-color: white;
+    --folder-radius: 3rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+</style>

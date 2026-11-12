@@ -4,7 +4,12 @@
   "private": true,
   "description": "laurenawilkinson's software development portfolio website.",
   "author": "laurenawilkinson",
-  "scripts": {},
-  "dependencies": {},
-  "devDependencies": {}
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.11"
+  }
 }

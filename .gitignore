@@ -1,2 +1,5 @@
 node_modules/
 .cache/
+.astro/
+.env
+dist/
